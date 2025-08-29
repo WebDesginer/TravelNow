@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة الرحلات العالمية</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tahoma', sans-serif;
+            direction: rtl;
+            background-color: #fdfdfd;
+        }
+        header {
+            background: #004080;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: rgb(255, 255, 255);
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .hero {
+            background: url('https://source.unsplash.com/1600x600/?travel,beach') no-repeat center;
+            background-size: cover;
+            color: rgb(93, 0, 255);
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px #000;
+        }
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background: #ffcc00;
+            color: #004080;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .offers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card h3 {
+            margin: 15px 0;
+            color: #004080;
+        }
+        .card p {
+            padding: 0 10px;
+            font-size: 16px;
+            color: #333;
+        }
+        .card .btn {
+            margin: 15px 0;
+            display: inline-block;
+        }
+        footer {
+            background: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>شركة الرحلات العالمية</h1>
+        <nav>
+            <a href="company.html">الرئيسية</a>
+            <a href="tours.html">الرحلات</a>
+            <a href="booking.html">الحجز</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>اكتشف العالم معنا</h1>
+        <p>أفضل الرحلات لأجمل الوجهات السياحية في مصر والعالم</p>
+        <a href="tours.html" class="btn">شاهد العروض</a>
+    </section>
+
+    <section class="offers">
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?sharm-el-sheikh" alt="شرم الشيخ">
+            <h3>رحلة شرم الشيخ</h3>
+            <p>استمتع بأجمل الشواطئ والشعاب المرجانية في شرم الشيخ.</p>
+            <a href="booking.html" class="btn">احجز الآن</a>
+        </div>
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?hurghada" alt="الغردقة">
+            <h3>رحلة الغردقة</h3>
+            <p>أفضل العطلات في الغردقة مع أنشطة بحرية ممتعة.</p>
+            <a href="booking.html" class="btn">احجز الآن</a>
+        </div>
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?luxor" alt="الأقصر وأسوان">
+            <h3>رحلة الأقصر وأسوان</h3>
+            <p>اكتشف عراقة الحضارة المصرية القديمة في الأقصر وأسوان.</p>
+            <a href="booking.html" class="btn">احجز الآن</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 شركة الرحلات العالمية - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>

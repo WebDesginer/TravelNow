@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرحلات - شركة الرحلات العالمية</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tahoma', sans-serif;
+            direction: rtl;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: #004080;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #004080;
+        }
+        .tours-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .tour-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .tour-card:hover {
+            transform: scale(1.05);
+        }
+        .tour-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .tour-card h3 {
+            margin: 10px 0;
+            color: #004080;
+        }
+        .tour-card p {
+            font-size: 16px;
+            color: #333;
+            padding: 0 10px;
+        }
+        .price {
+            font-size: 18px;
+            color: #ff6600;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .btn {
+            background: #ffcc00;
+            color: #004080;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        footer {
+            background: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>شركة الرحلات العالمية</h1>
+    <nav>
+        <a href="company.html">الرئيسية</a>
+        <a href="tours.html">الرحلات</a>
+        <a href="booking.html">الحجز</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+</header>
+
+<h1>الرحلات والعروض السياحية</h1>
+
+<section class="tours-container">
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/400x300/?sharm" alt="شرم الشيخ">
+        <h3>رحلة شرم الشيخ</h3>
+        <p>3 ليالي في منتجع فاخر + إفطار مجاني.</p>
+        <div class="price">السعر: 2500 جنيه</div>
+        <a href="booking.html" class="btn">احجز الآن</a>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/400x300/?hurghada" alt="الغردقة">
+        <h3>رحلة الغردقة</h3>
+        <p>4 ليالي + رحلات بحرية + غطس.</p>
+        <div class="price">السعر: 3000 جنيه</div>
+        <a href="booking.html" class="btn">احجز الآن</a>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/400x300/?luxor" alt="الأقصر">
+        <h3>رحلة الأقصر وأسوان</h3>
+        <p>5 ليالي في أجواء فرعونية مميزة.</p>
+        <div class="price">السعر: 3500 جنيه</div>
+        <a href="booking.html" class="btn">احجز الآن</a>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/400x300/?north-coast" alt="الساحل الشمالي">
+        <h3>رحلة الساحل الشمالي</h3>
+        <p>استمتع بأجمل القرى السياحية.</p>
+        <div class="price">السعر: 4000 جنيه</div>
+        <a href="booking.html" class="btn">احجز الآن</a>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/400x300/?dahab" alt="دهب">
+        <h3>رحلة دهب</h3>
+        <p>3 ليالي في أجمل شواطئ البحر الأحمر.</p>
+        <div class="price">السعر: 2200 جنيه</div>
+        <a href="booking.html" class="btn">احجز الآن</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 شركة الرحلات العالمية - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

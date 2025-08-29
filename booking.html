@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحجز - شركة الرحلات العالمية</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tahoma', sans-serif;
+            direction: rtl;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: #004080;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #004080;
+        }
+        .form-container {
+            width: 80%;
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #004080;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        input[type="date"] {
+            font-size: 16px;
+        }
+        .btn {
+            background: #ffcc00;
+            color: #004080;
+            padding: 12px;
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            width: 100%;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #ffc107;
+        }
+        footer {
+            background: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>شركة الرحلات العالمية</h1>
+    <nav>
+        <a href="company.html">الرئيسية</a>
+        <a href="tours.html">الرحلات</a>
+        <a href="booking.html">الحجز</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+</header>
+
+<h1>احجز رحلتك الآن</h1>
+
+<div class="form-container">
+    <form action="thankyou.html" method="POST">
+        <label for="name">الاسم الكامل:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="phone">رقم الهاتف:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="tour">اختر الرحلة:</label>
+        <select id="tour" name="tour" required>
+            <option value="">اختر من القائمة</option>
+            <option value="شرم الشيخ">رحلة شرم الشيخ</option>
+            <option value="الغردقة">رحلة الغردقة</option>
+            <option value="الأقصر وأسوان">رحلة الأقصر وأسوان</option>
+            <option value="الساحل الشمالي">رحلة الساحل الشمالي</option>
+            <option value="دهب">رحلة دهب</option>
+        </select>
+
+        <label for="persons">عدد الأشخاص:</label>
+        <input type="number" id="persons" name="persons">
+
+        <label for="date">تاريخ الرحلة:</label>
+        <input type="date" id="date" name="date" required>
+
+        <button type="submit" class="btn">تأكيد الحجز</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 شركة الرحلات العالمية - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
